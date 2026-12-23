@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html  lang="en">
+	<head>
+		<meta charset="utf-8" >
+		<title>ES Projects</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="icon" href="i/mark.svg">
+		<!-- AOS 3.0.0-beta.6 plugin CSS (Animations) -->
+		
+		<!-- Google Fonts -->
+		
+		<!-- Startup CSS + Bootstrap CSS (Styles for all blocks) - Remove ".min" if you want to edit a css code -->
+		<link href="css/styles.min.css" rel="stylesheet" />
+		<!-- jQuery 3.6.0 (uncomment line below if you need jQuery) -->
+		<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> -->
+		<!-- Open graph settings (social networks sharing settings) -->
+		<meta name='twitter:card' content='summary_large_image'>
+		<!-- Open graph settings end -->
+	<link rel="stylesheet" href="css/brand.css"></head> 
+	<body class="esprojects">
+
+<!-- Navigation 2 -->
+	<nav class="bg-bg-3 sticky-top py-4 py-lg-7">
+		<div class="d-block d-lg-none">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-3">
+						<a class="btn btn-width-equal-height d-lg-none rounded-circle custom-mobile-nav-btn" data-bs-toggle="offcanvas" data-bs-target="#custom-id-efynlemm"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="fill-light-1"><path d="M2.00016 5.33333H14.0002C14.177 5.33333 14.3465 5.2631 14.4716 5.13807C14.5966 5.01305 14.6668 4.84348 14.6668 4.66667C14.6668 4.48986 14.5966 4.32029 14.4716 4.19526C14.3465 4.07024 14.177 4 14.0002 4H2.00016C1.82335 4 1.65378 4.07024 1.52876 4.19526C1.40373 4.32029 1.3335 4.48986 1.3335 4.66667C1.3335 4.84348 1.40373 5.01305 1.52876 5.13807C1.65378 5.2631 1.82335 5.33333 2.00016 5.33333ZM14.0002 10.6667H2.00016C1.82335 10.6667 1.65378 10.7369 1.52876 10.8619C1.40373 10.987 1.3335 11.1565 1.3335 11.3333C1.3335 11.5101 1.40373 11.6797 1.52876 11.8047C1.65378 11.9298 1.82335 12 2.00016 12H14.0002C14.177 12 14.3465 11.9298 14.4716 11.8047C14.5966 11.6797 14.6668 11.5101 14.6668 11.3333C14.6668 11.1565 14.5966 10.987 14.4716 10.8619C14.3465 10.7369 14.177 10.6667 14.0002 10.6667ZM14.0002 7.33333H2.00016C1.82335 7.33333 1.65378 7.40357 1.52876 7.5286C1.40373 7.65362 1.3335 7.82319 1.3335 8C1.3335 8.17681 1.40373 8.34638 1.52876 8.4714C1.65378 8.59643 1.82335 8.66667 2.00016 8.66667H14.0002C14.177 8.66667 14.3465 8.59643 14.4716 8.4714C14.5966 8.34638 14.6668 8.17681 14.6668 8C14.6668 7.82319 14.5966 7.65362 14.4716 7.5286C14.3465 7.40357 14.177 7.33333 14.0002 7.33333Z"></path></svg></a>
+					</div>
+					<div class="col-6 text-center">
+						<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/brand.png"></span></a>
+					</div>
+					<div class="col-3">
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="offcanvas offcanvas-start bg-bg-3" id="custom-id-efynlemm" aria-hidden="true">
+			<div class="offcanvas-header">
+				<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/brand.png"></span></a>
+				<a class="btn btn-sm btn-width-equal-height btn-bg-3" data-bs-dismiss="offcanvas"><svg width="24" height="24" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="fill-dark-2"><path d="M8.9398 8L13.1398 3.80667C13.2653 3.68113 13.3359 3.51087 13.3359 3.33333C13.3359 3.1558 13.2653 2.98554 13.1398 2.86C13.0143 2.73447 12.844 2.66394 12.6665 2.66394C12.4889 2.66394 12.3187 2.73447 12.1931 2.86L7.9998 7.06L3.80646 2.86C3.68093 2.73447 3.51066 2.66394 3.33313 2.66394C3.1556 2.66394 2.98533 2.73447 2.8598 2.86C2.73426 2.98554 2.66374 3.1558 2.66374 3.33333C2.66374 3.51087 2.73426 3.68113 2.8598 3.80667L7.0598 8L2.8598 12.1933C2.79731 12.2553 2.74771 12.329 2.71387 12.4103C2.68002 12.4915 2.6626 12.5787 2.6626 12.6667C2.6626 12.7547 2.68002 12.8418 2.71387 12.9231C2.74771 13.0043 2.79731 13.078 2.8598 13.14C2.92177 13.2025 2.99551 13.2521 3.07675 13.2859C3.15798 13.3198 3.24512 13.3372 3.33313 13.3372C3.42114 13.3372 3.50827 13.3198 3.58951 13.2859C3.67075 13.2521 3.74449 13.2025 3.80646 13.14L7.9998 8.94L12.1931 13.14C12.2551 13.2025 12.3288 13.2521 12.4101 13.2859C12.4913 13.3198 12.5785 13.3372 12.6665 13.3372C12.7545 13.3372 12.8416 13.3198 12.9228 13.2859C13.0041 13.2521 13.0778 13.2025 13.1398 13.14C13.2023 13.078 13.2519 13.0043 13.2857 12.9231C13.3196 12.8418 13.337 12.7547 13.337 12.6667C13.337 12.5787 13.3196 12.4915 13.2857 12.4103C13.2519 12.329 13.2023 12.2553 13.1398 12.1933L8.9398 8Z"></path></svg></a>
+			</div>
+			<div class="offcanvas-body"><div><a href="index.html" class="fw-bold text-dark-1 py-2 d-inline-block">Home</a></div><div><a href="training.html" class="fw-bold text-dark-1 py-2 d-inline-block">Training</a></div><div><a href="services.html" class="fw-bold text-dark-1 py-2 d-inline-block">Services</a></div><div><a href="projects.html" class="fw-bold text-dark-1 py-2 d-inline-block">Projects</a></div><div><a href="about.html" class="fw-bold text-dark-1 py-2 d-inline-block">About</a></div><div><a href="contact.html" class="fw-bold text-dark-1 py-2 d-inline-block">Contact</a></div></div>
+		</div>
+		<div class="d-none d-lg-block">
+			<div class="container">
+				<div class="row justify-content-between align-items-center">
+					<div class="col-2">
+						<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/brand.png"></span> </a>
+					</div>
+					<div class="col-8 d-flex justify-content-end">
+						<a href="index.html" class="fw-bold mx-4 text-dark-1">Home</a>
+						<a href="training.html" class="fw-bold mx-4 text-dark-1" draggable="true">Training</a>
+						<a href="services.html" class="fw-bold mx-4 text-dark-1">Services</a>
+						<a href="projects.html" class="fw-bold text-dark-1 ms-4">Projects</a>
+						<a href="about.html" class="fw-bold text-dark-1 ms-4">About</a>
+						<a href="contact.html" class="fw-bold text-dark-1 ms-4">Contact</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</nav>
+	<!-- Content 2-->
+		<section class="text-center bg-bg-3 py-lg-10 py-5">
+			<div class="container">
+				<h2 class="m-xxl-8 m-md-4 display-4">Rethinking how we synthesise evidence</h2>
+				<p class="fs-2 remove-br-sm">We develop innovative approaches to identifying, organising, synthesising and communicating research evidence, responding to the increasingly urgent need for trustworthy and accessible knowledge.</p>
+				<p class="fs-2 remove-br-sm">Our projects combine established scientific methods with advances in artificial intelligence, research automation, typology development and interactive data visualisation, pushing the boundaries of what evidence synthesis can achieve.</p>
+			</div>
+		</section>
+		<!-- Content 11 -->
+			<section class="py-10 py-lg-20 text-center bg-bg-3">
+				<h2 class="text-center display-5 mb-lg-20 mb-6">Our methodological expertise</h2>
+				<div class="container">
+					<div class="row my-xxl-8">
+						<div class="mb-8 mb-lg-0 col-lg-4">
+							<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="12" cy="14" r="8" fill="none">
+								</circle>
+								<path d="M12 10v4M9 2h6" fill="none">
+								</path>
+							</svg>
+							<h2 class="fs-3 mb-4 mt-6">Rapid evidence landscaping</h2>
+							<p class="mb-0">Making sense of vast bodies of research within decision-relevant timescales</p>
+						</div>
+						<div class="mb-8 mb-lg-0 col-lg-4">
+							<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M10 3C11.5 9 13 10.5 19 12C13 13.5 11.5 15 10 21C8.5 15 7 13.5 1 12C7 10.5 8.5 9 10 3Z" fill="none">
+								</path>
+								<circle cx="20" cy="4" r="2.5" fill="none">
+								</circle>
+							</svg>
+							<h2 class="fs-3 mb-4 mt-6">AI-assisted evidence synthesis</h2>
+							<p class="mb-0">Innovative, transparent and human-validated research workflows.</p>
+						</div>
+						<div class="col-lg-4">
+							<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+								<circle cx="12" cy="5" r="3" fill="none">
+								</circle>
+								<circle cx="5" cy="19" r="3" fill="none">
+								</circle>
+								<circle cx="19" cy="19" r="3" fill="none">
+								</circle>
+								<path d="M12 8v4M5 16v-1a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v1" fill="none">
+								</path>
+							</svg>
+							<h2 class="fs-3 mb-4 mt-6">Typology development</h2>
+							<p class="mb-0">Developing conceptual frameworks to understand complex research fields.</p>
+						</div>
+					</div>
+					<div class="row my-xxl-12">
+						<div class="mb-8 mb-lg-0 col-lg-4">
+							<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-action-1 stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" fill="none">
+								</path>
+								<path d="M21 3v5h-5" fill="none">
+								</path>
+								<path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" fill="none">
+								</path>
+								<path d="M8 16H3v5" fill="none">
+								</path>
+							</svg>
+							<h2 class="fs-3 mb-4 mt-6">Living evidence synthesis</h2>
+							<p class="mb-0">Building evidence resources that evolve as new knowledge emerges.</p>
+						</div>
+						<div class="mb-8 mb-lg-0 col-lg-4">
+							<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-action-1 stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+								<rect width="7" height="9" x="3" y="3" rx="1" fill="none">
+								</rect>
+								<rect width="7" height="5" x="14" y="3" rx="1" fill="none">
+								</rect>
+								<rect width="7" height="9" x="14" y="12" rx="1" fill="none">
+								</rect>
+								<rect width="7" height="5" x="3" y="16" rx="1" fill="none">
+								</rect>
+							</svg>
+							<h2 class="fs-3 mb-4 mt-6">Interactive evidence resources</h2>
+							<p class="mb-0">Empowering users to explore and interrogate evidence for themselves.</p>
+						</div>
+						<div class="col-lg-4">
+							<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-action-1 stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+								<path d="m18 16 4-4-4-4" fill="none">
+								</path>
+								<path d="m6 8-4 4 4 4" fill="none">
+								</path>
+								<path d="m14.5 4-5 16" fill="none">
+								</path>
+							</svg>
+							<h2 class="fs-3 mb-4 mt-6">Research software</h2>
+							<p class="mb-0">Developing tools that improve the efficiency and accessibility of research.</p>
+						</div>
+					</div>
+					<div class="row" style="justify-content: center; align-items: center;">
+						<div class="col-6">
+							<a href="#ostara" class="btn btn-action-1">Explore our past and current projects ↓</a>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- Blog 10 -->
+				<section class="bg-bg-3 py-8" is="ostara">
+					<div class="container">
+						<div class="mb-xxl-12">
+							<hr>
+						</div>
+						<p>SHOWCASE</p>
+						<div class="row justify-content-center">
+							<div class="col-lg-12 mb-xxl-8">
+								<div class="row">
+									<div class="col-10">
+										<h1 class="mb-4 mb-md-8">Collective action for transformational change</h1>
+										<p class="fs-1 text-dark-1 fst-italic">Needs-led research responding to urgent sustainability challenges.</p>
+									</div>
+									<div class="col-2">
+										<img src="i/ostarathin.png" alt="" class="img-fluid">
+									</div>
+								</div>
+								<p class="fs-1 text-dark-1">Transforming global commodity supply chains requires collective action that moves beyond individual organisations and incremental improvements. Working with the Ostara Collective, we developed a rapid evidence landscape to better understand how collective action takes place, the mechanisms through which it operates, and the barriers and enabling conditions that shape its success.</p>
+								<p class="fs-1 text-dark-1">Designed around the needs of practitioners seeking transformational change, the project combined automated literature searching, AI-assisted evidence synthesis, human validation and bespoke typology development.</p>
+								<p class="fs-1 text-dark-1">In just three weeks, we processed more than 75,000 search results from academic and grey literature, developing interactive resources that allow users to explore the evidence and examine real-world examples of collective action.</p>
+							</div>
+						</div>
+					</div>
+					<div class="container my-xxl-8 mb-xxl-16">
+						<div class="row">
+							<h2 class="mb-xxl-8">Key achievements:</h2>
+							<div class="mb-8 mb-md-0 col-md-4">
+								<h1 class="mb-4 lh-lg">75,000+</h1>
+								<p class="mb-0 fs-3">search results processed</p>
+							</div>
+							<div class="mb-8 mb-md-0 col-md-4">
+								<h1 class="mb-4 lh-lg">3 weeks</h1>
+								<p class="mb-0 fs-3">from searching to delivery</p>
+							</div>
+							<div class="mb-8 mb-md-0 col-md-4">
+								<h1 class="mb-4 lh-lg">2 independent</h1>
+								<p class="mb-0 fs-3">interactive evidence dashboards</p>
+							</div>
+						</div>
+					</div>
+					<div class="container">
+						<div class="row">
+							<h2 class="my-xxl-8">Featured outputs:</h2>
+							<div class="mb-8 mb-lg-0 d-flex col-lg-6">
+								<div class="w-100 px-4 py-12 bg-bg-2">
+									<img src="i/commodityexplorer.png" alt="" class="img-fluid w-100">
+									<h2 class="fs-3 mb-4 mt-xxl-8">Commodity Explorer</h2>
+									<p class="mb-0 remove-br-lg">Explore collective action across commodity<br>supply chains, contexts and mechanisms.</p>
+									<a href="#" class="mt-xxl-16"></a>
+									<a class="btn btn-action-1" draggable="true" href="https://collectiveactionmap.github.io/commodity_case_explorer.html" target="_blank">Visit the Commodity explorer</a>
+								</div>
+							</div>
+							<div class="mb-8 mb-lg-0 d-flex col-lg-6">
+								<div class="w-100 px-4 py-12 bg-bg-2">
+									<img src="i/ostaraevidenceatlas.png" alt="" class="img-fluid w-100">
+									<h2 class="fs-3 mb-4 mt-xxl-8">Evidence Atlas</h2>
+									<p class="mb-0 remove-br-lg">Interrogate the underlying research evidence<br>and explore patterns and gaps in knowledge.</p>
+									<a href="#" class="mt-xxl-16"></a>
+									<a class="btn btn-action-1" href="https://collectiveactionmap.github.io/evidence_atlas.html" target="_blank">Visit the Evidence Atlas</a>
+								</div>
+							</div>
+							<h2 class="mb-xxl-4 mt-xxl-8">Methodological expertise:</h2>
+							<p class="fs-1">Rapid landscaping · AI-assisted screening and extraction · Typology development · Grey literature · Knowledge exchange</p>
+						</div>
+					</div>
+				</section>
+				<!-- Blog 10 -->
+					<section class="bg-bg-3 py-8">
+						<div class="container">
+							<div class="mb-xxl-12">
+								<hr>
+							</div>
+							<p>SHOWCASE</p>
+							<div class="row justify-content-center">
+								<div class="col-lg-12 mb-xxl-8">
+									<div class="row">
+										<div class="col-10">
+											<h1 class="mb-4 mb-md-8">Living evidence synthesis at an unprecedented scale</h1>
+											<p class="fs-1 text-dark-1 fst-italic">Keeping pace with a rapidly expanding body of global research.</p>
+										</div>
+										<div class="col-2">
+											<img src="i/logo-2.png" alt="" class="img-fluid">
+										</div>
+									</div>
+									<p class="fs-1 text-dark-1">Salmon farming is a rapidly expanding global industry associated with complex environmental, social, economic and animal welfare challenges. The scale and continued growth of the scientific literature make it increasingly difficult for researchers, policymakers and civil society to navigate the evidence and identify gaps in knowledge.</p>
+									<p class="fs-1 text-dark-1">We developed a living evidence map of global salmon farming, combining automated literature searching, human-validated AI-assisted screening, bespoke topic classification and interactive evidence visualisation. The project brings together more than 28,000 research articles within a freely accessible and searchable evidence resource.</p>
+									<p class="fs-1 text-dark-1">Underpinned by a bespoke, open-source research infrastructure, the map is updated automatically every month. Rather than producing a static snapshot of the literature, the project demonstrates how evidence synthesis can become a continually evolving resource, supporting research, policy and practice as new knowledge emerges.</p>
+								</div>
+							</div>
+						</div>
+						<div class="container my-xxl-8 mb-xxl-16">
+							<div class="row">
+								<h2 class="mb-xxl-8">Key achievements:</h2>
+								<div class="mb-8 mb-md-0 col-md-3">
+									<h1 class="mb-4 lh-lg">215,000+</h1>
+									<p class="mb-0 fs-3">search results screened</p>
+								</div>
+								<div class="mb-8 mb-md-0 col-md-3">
+									<h1 class="mb-4 lh-lg">28,000+</h1>
+									<p class="mb-0 fs-3">Included research articles</p>
+								</div>
+								<div class="mb-8 mb-md-0 col-md-3">
+									<h1 class="mb-4 lh-lg">21</h1>
+									<p class="mb-0 fs-3">bibliographic literature databases</p>
+								</div>
+								<div class="mb-8 mb-md-0 col-md-3">
+									<h1 class="mb-4 lh-lg">Monthly</h1>
+									<p class="mb-0 fs-3">automated updates</p>
+								</div>
+							</div>
+						</div>
+						<div class="container">
+							<div class="row">
+								<h2 class="my-xxl-8">Featured outputs:</h2>
+								<div class="mb-8 mb-lg-0 d-flex col-lg-6">
+									<div class="w-100 px-4 py-12 bg-bg-2">
+										<img src="i/salmonmap.png" alt="" class="img-fluid w-100" draggable="true">
+										<h2 class="fs-3 mb-4 mt-xxl-8">Living evidence map</h2>
+										<p class="mb-0 remove-br-lg">An interactive, openly accessible resource for exploring research by topic, geography, species and publication year.</p>
+										<a href="#" class="mt-xxl-16"></a>
+										<a href="#" class="btn btn-action-1">Visit the interactive dashboard</a>
+									</div>
+								</div>
+								<div class="mb-8 mb-lg-0 d-flex col-lg-6">
+									<div class="w-100 px-4 py-12 bg-bg-2">
+										<img src="i/salmonmapresults.png" alt="" class="img-fluid w-100">
+										<h2 class="fs-3 mb-4 mt-xxl-8">Regularly updated reports</h2>
+										<p class="mb-0 remove-br-lg">Methods and Results reports that are updated dynamically with every monthly evidence map update.</p>
+										<a href="#" class="mt-xxl-16"></a>
+										<a href="#" class="btn btn-action-1">Read the living results report</a>
+									</div>
+								</div>
+								<h2 class="mb-xxl-4 mt-xxl-8">Methodological expertise:</h2>
+								<p class="fs-1">Living evidence synthesis · Large-scale evidence mapping · AI-assisted screening and classification · Research automation · Software development · Open science</p>
+							</div>
+						</div>
+					</section>
+					<!-- Blog 10 -->
+						<section class="bg-bg-3 py-8">
+							<div class="container">
+								<div class="mb-xxl-12">
+									<hr>
+								</div>
+								<p>SHOWCASE</p>
+								<div class="row justify-content-center">
+									<div class="col-lg-12 mb-xxl-8">
+										<div class="row">
+											<div class="col-10">
+												<h1 class="mb-4 mb-md-8">Mapping a decade of global climate and agricultural research</h1>
+												<p class="fs-1 text-dark-1 fst-italic">Making the evidence base accessible to inform future research priorities.</p>
+											</div>
+											<div class="col-2">
+												<img src="i/ilricgiar.png" alt="" class="img-fluid">
+											</div>
+										</div>
+										<p class="fs-1 text-dark-1">CGIAR has undertaken extensive research on the relationships between climate change and agri-food systems across the Global South. Yet the breadth and diversity of this research make it challenging to understand where knowledge is concentrated, where important gaps remain and how future research should be prioritised.</p>
+										<p class="fs-1 text-dark-1">Working with the International Livestock Research Institute (ILRI), we developed a bespoke interactive evidence dashboard for a scoping review of CGIAR research published between 2012 and 2023. The resource brings together 2,652 articles by more than 12,000 authors, covering research across 147 countries.</p>
+										<p class="fs-1 text-dark-1">Through bibliographic data enrichment, data restructuring and bespoke software development, we transformed the coded review database into an interactive resource encompassing climate change impacts, adaptation and mitigation options, and methods for assessing climate–agriculture interactions.</p>
+										<p class="fs-1 text-dark-1">The dashboard allows users to navigate a detailed three-level thematic classification, explore geographical and temporal patterns, investigate research across agricultural products and identify the individual studies underpinning each visualisation.</p>
+									</div>
+								</div>
+							</div>
+							<div class="container my-xxl-8 mb-xxl-16">
+								<div class="row">
+									<h2 class="mb-xxl-8">Key achievements:</h2>
+									<div class="mb-8 mb-md-0 col-md-3">
+										<h1 class="mb-4 lh-lg">2,652</h1>
+										<p class="mb-0 fs-3">research articles visualised</p>
+									</div>
+									<div class="mb-8 mb-md-0 col-md-3">
+										<h1 class="mb-4 lh-lg">147</h1>
+										<p class="mb-0 fs-3">countries coded</p>
+									</div>
+									<div class="mb-8 mb-md-0 col-md-3">
+										<h1 class="mb-4 lh-lg">649</h1>
+										<p class="mb-0 fs-3">scientific journals</p>
+									</div>
+									<div class="mb-8 mb-md-0 col-md-3">
+										<h1 class="mb-4 lh-lg">125</h1>
+										<p class="mb-0 fs-3">thematic classifications</p>
+									</div>
+								</div>
+							</div>
+							<div class="container">
+								<h2 class="mb-xxl-8">Key achievements:</h2>
+								<div class="row my-xxl-8">
+									<div class="mb-8 mb-lg-0 col-lg-4">
+										<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+											<circle cx="12" cy="14" r="8" fill="none">
+											</circle>
+											<path d="M12 10v4M9 2h6" fill="none">
+											</path>
+										</svg>
+										<h2 class="fs-3 mb-4 mt-6">Geographical exploration</h2>
+										<p class="mb-0">Interactive country-level mapping and regional analysis.</p>
+									</div>
+									<div class="mb-8 mb-lg-0 col-lg-4">
+										<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+											<path d="M10 3C11.5 9 13 10.5 19 12C13 13.5 11.5 15 10 21C8.5 15 7 13.5 1 12C7 10.5 8.5 9 10 3Z" fill="none">
+											</path>
+											<circle cx="20" cy="4" r="2.5" fill="none">
+											</circle>
+										</svg>
+										<h2 class="fs-3 mb-4 mt-6">Hierarchical theme explorer</h2>
+										<p class="mb-0">Explore five overarching themes, 18 subthemes and 102 detailed classifications.</p>
+									</div>
+									<div class="col-lg-4">
+										<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+											<circle cx="12" cy="5" r="3" fill="none">
+											</circle>
+											<circle cx="5" cy="19" r="3" fill="none">
+											</circle>
+											<circle cx="19" cy="19" r="3" fill="none">
+											</circle>
+											<path d="M12 8v4M5 16v-1a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v1" fill="none">
+											</path>
+										</svg>
+										<h2 class="fs-3 mb-4 mt-6">Adaptation and mitigation</h2>
+										<p class="mb-0">Explore the nature and characteristics of climate responses.</p>
+									</div>
+								</div>
+								<div class="row my-xxl-12">
+									<div class="mb-8 mb-lg-0 col-lg-4">
+										<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-action-1 stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+											<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" fill="none">
+											</path>
+											<path d="M21 3v5h-5" fill="none">
+											</path>
+											<path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" fill="none">
+											</path>
+											<path d="M8 16H3v5" fill="none">
+											</path>
+										</svg>
+										<h2 class="fs-3 mb-4 mt-6">Agricultural products</h2>
+										<p class="mb-0">Investigate research across crops, trees, livestock and fisheries.</p>
+									</div>
+									<div class="mb-8 mb-lg-0 col-lg-4">
+										<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-action-1 stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+											<rect width="7" height="9" x="3" y="3" rx="1" fill="none">
+											</rect>
+											<rect width="7" height="5" x="14" y="3" rx="1" fill="none">
+											</rect>
+											<rect width="7" height="9" x="14" y="12" rx="1" fill="none">
+											</rect>
+											<rect width="7" height="5" x="3" y="16" rx="1" fill="none">
+											</rect>
+										</svg>
+										<h2 class="fs-3 mb-4 mt-6">Linked visualisations</h2>
+										<p class="mb-0">Select graphical elements to retrieve their underlying research articles.</p>
+									</div>
+									<div class="col-lg-4">
+										<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-action-1 stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+											<path d="m18 16 4-4-4-4" fill="none">
+											</path>
+											<path d="m6 8-4 4 4 4" fill="none">
+											</path>
+											<path d="m14.5 4-5 16" fill="none">
+											</path>
+										</svg>
+										<h2 class="fs-3 mb-4 mt-6">Searchable evidence database</h2>
+										<p class="mb-0">Boolean searching, bibliographic metadata, abstracts and thematic coding.</p>
+									</div>
+								</div>
+							</div>
+							<div class="container">
+								<div class="row">
+									<h2 class="my-xxl-8">Featured outputs:</h2>
+									<div class="mb-8 mb-lg-0 d-flex col-lg-12">
+										<div class="w-100 px-4 py-12 bg-bg-2">
+											<img src="i/cgiartopicalreview.png" alt="" class="img-fluid w-100" draggable="true">
+											<h2 class="fs-3 mb-4 mt-xxl-8">CGIAR climate research evidence dashboard</h2>
+											<p class="mb-0 remove-br-lg">A bespoke interactive evidence resource enabling researchers, research funders and decision-makers to explore 12 years of CGIAR research on climate change and agri-food systems. The dashboard connects geographical maps, hierarchical thematic classifications, publication trends, agricultural products and detailed adaptation and mitigation characteristics directly to a searchable database of the underlying research.</p>
+											<a href="#" class="mt-xxl-16"></a>
+											<a href="#" class="btn btn-action-1">Explore the evidence dashboard</a>
+										</div>
+									</div>
+									<div class="mb-8 mb-lg-0 d-flex col-lg-6">
+									</div>
+									<h2 class="mb-xxl-4 mt-xxl-8">Methodological expertise:</h2>
+									<p class="fs-1">Interactive evidence portals · Bespoke software development · Bibliographic data enrichment · Hierarchical data modelling · Evidence visualisation</p>
+								</div>
+							</div>
+						</section>
+						<!-- Blog 10 -->
+							<section class="bg-bg-3 py-8">
+								<div class="container">
+									<div class="mb-xxl-12">
+										<hr>
+									</div>
+									<p>SHOWCASE</p>
+									<div class="row justify-content-center">
+										<div class="col-lg-12 mb-xxl-8">
+											<div class="row">
+												<div class="col-10">
+													<h1 class="mb-4 mb-md-8">Responsive evidence mapping for biodiversity policy</h1>
+													<p class="fs-1 text-dark-1 fst-italic">Representative assessments of complex evidence bases within policy-relevant timescales.</p>
+												</div>
+												<div class="col-2">
+													<img src="i/biodiversa.jpeg" alt="" class="img-fluid">
+												</div>
+											</div>
+											<p class="fs-1 text-dark-1">Effective biodiversity policy depends on understanding the extent, distribution and nature of existing research evidence. However, comprehensively mapping large bodies of literature can require substantial time and resources.</p>
+											<p class="fs-1 text-dark-1">In collaboration with the French Foundation for Research on Biodiversity (FRB) and Biodiversa+, the European Biodiversity Partnership, our Director has led a series of systematic evidence mapping projects addressing priority questions for biodiversity research, conservation and environmental policy.</p>
+											<p class="fs-1 text-dark-1">These projects employ an innovative approach based on progressive random subsampling, with manual screening and data extraction. By completing the entire review process for successive random samples of the literature, this approach enables representative assessments of research clusters and knowledge gaps within available time and resources, whilst retaining the principles of systematic, transparent and reproducible evidence synthesis.</p>
+										</div>
+									</div>
+								</div>
+								<div class="container">
+									<div class="row">
+										<h2 class="my-xxl-8">Featured outputs:</h2>
+										<div class="mb-8 mb-lg-0 d-flex col-lg-4">
+											<div class="w-100 px-4 bg-bg-2 py-12">
+												<img src="i/biodiversaplus1.png" alt="" class="img-fluid">
+												<p class="mb-0 remove-br-lg">2025</p>
+												<h2 class="fs-3 mb-4 mt-xxl-8">Terrestrial protected areas</h2>
+												<p class="mb-0 remove-br-lg">An evidence map of 275 included articles on methods, metrics, and indicators for monitoring biodiversity in terrestrial protected areas.</p>
+												<a class="mt-xxl-16" href="https://www.biodiversa.eu/wp-content/uploads/2025/10/Biodiversa_D4.11_Desk-Study-terrestrial-protected-areas.pdf" target="_blank"></a>
+												<a class="btn btn-action-1" href="https://www.biodiversa.eu/wp-content/uploads/2025/10/Biodiversa_D4.11_Desk-Study-terrestrial-protected-areas.pdf" target="_blank">Read the report →</a>
+											</div>
+										</div>
+										<div class="mb-8 mb-lg-0 d-flex col-lg-4">
+											<div class="w-100 px-4 py-12 bg-bg-2">
+												<img src="i/biodiversaplus2.png" alt="" class="img-fluid">
+												<p class="mb-0 remove-br-lg">2026</p>
+												<h2 class="fs-3 mb-4 mt-xxl-8">European blue food consumption</h2>
+												<p class="mb-0 remove-br-lg">An evidence map of 210 included studies on the social and ecological impacts of salmon, cod, sea bass and sea bream aquaculture</p>
+												<a class="mt-xxl-16" href="https://www.biodiversa.eu/2026/05/29/what-do-we-know-about-the-biodiversity-and-social-impacts-of-european-blue-food-consumption/" target="_blank"></a>
+												<a class="btn btn-action-1" href="https://www.biodiversa.eu/2026/05/29/what-do-we-know-about-the-biodiversity-and-social-impacts-of-european-blue-food-consumption/" target="_blank">Read the report →</a>
+											</div>
+										</div>
+										<div class="mb-8 mb-lg-0 d-flex col-lg-4">
+											<div class="w-100 px-4 py-12 bg-bg-2">
+												<img src="i/biodiversa.jpg" alt="" class="img-fluid">
+												<p class="mb-0 remove-br-lg">Ongoing</p>
+												<h2 class="fs-3 mb-4 mt-xxl-8">Soil microbial biodiversity</h2>
+												<p class="mb-0 remove-br-lg" draggable="true">An evidence map of soil microbial biodiversity metrics and indicators used to assess antrhopogenically disturbed soils.</p>
+												<a class="mt-xxl-16" href="https://doi.org/10.57808/proceed.2026.33" target="_blank"></a>
+												<a class="btn btn-action-1" href="https://doi.org/10.57808/proceed.2026.33" target="_blank">Read the report →</a>
+											</div>
+										</div>
+										<h2 class="mt-xxl-8 mb-xxl-8">Key methodological strengths:</h2>
+										<div class="row">
+											<div class="col-4">
+												<svg width="61" height="60" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.3">
+													<circle cx="3" cy="3" r="1.65">
+													</circle>
+													<circle cx="9" cy="3" r="1.65" fill="currentColor">
+													</circle>
+													<circle cx="15" cy="3" r="1.65">
+													</circle>
+													<circle cx="21" cy="3" r="1.65">
+													</circle>
+													<circle cx="3" cy="9" r="1.65">
+													</circle>
+													<circle cx="9" cy="9" r="1.65">
+													</circle>
+													<circle cx="15" cy="9" r="1.65">
+													</circle>
+													<circle cx="21" cy="9" r="1.65" fill="currentColor">
+													</circle>
+													<circle cx="3" cy="15" r="1.65" fill="currentColor">
+													</circle>
+													<circle cx="9" cy="15" r="1.65">
+													</circle>
+													<circle cx="15" cy="15" r="1.65">
+													</circle>
+													<circle cx="21" cy="15" r="1.65">
+													</circle>
+													<circle cx="3" cy="21" r="1.65">
+													</circle>
+													<circle cx="9" cy="21" r="1.65">
+													</circle>
+													<circle cx="15" cy="21" r="1.65" fill="currentColor">
+													</circle>
+													<circle cx="21" cy="21" r="1.65">
+													</circle>
+												</svg>
+												<h2 class="my-xxl-8">Representative sampling</h2>
+												<p class="fs-1">Random subsampling to characterise complex evidence bases within available resources.</p>
+											</div>
+											<div class="col-4">
+												<svg width="61" height="60" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+													<circle cx="12" cy="6" r="4">
+													</circle>
+													<path d="M4 21v-2a8 8 0 0 1 16 0v2H4Z">
+													</path>
+													<path d="m9 16 2 2 4-4">
+													</path>
+												</svg>
+												<h2 class="my-xxl-8">Expert-led assessment</h2>
+												<p class="fs-1">Manual evidence assessment and coding, supported by reviewer consistency checking.</p>
+											</div>
+											<div class="col-4">
+												<svg width="61" height="60" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+													<path d="M3 8 12 3l9 5v2H3Z">
+													</path>
+													<path d="M6 13v5M12 13v5M18 13v5">
+													</path>
+													<path d="M3 21h18">
+													</path>
+												</svg>
+												<h2 class="my-xxl-8">Policy relevance</h2>
+												<p class="fs-1">Addressing priority knowledge needs and informing future research investment.</p>
+											</div>
+										</div>
+										<h2 class="mb-xxl-4 mt-xxl-8">Methodological expertise:</h2>
+										<p class="fs-1">Systematic mapping · Random subsampling · Rapid evidence synthesis · Manual data extraction · Research prioritisation · Science–policy interface</p>
+									</div>
+								</div>
+							</section>
+							<!-- Content 2-->
+								<section class="text-center bg-bg-3 py-xxl-8">
+									<div class="container">
+										<div class="mb-xxl-16">
+											<hr>
+										</div>
+										<h2 class="display-5 mb-6">What could we explore together?</h2>
+										<p class="fs-2 remove-br-sm mb-xxl-4">We welcome opportunities to work with people and organisations seeking to better understand<br> complex social and environmental challenges.</p>
+										<p class="fs-2 remove-br-sm mb-0">Whether through evidence synthesis, methodological innovation or creative storytelling, we are interested <br>in developing collaborative projects that contribute to meaningful change.</p>
+										<a href="contact.html" class="btn btn-action-1 m-xxl-8">Discuss an idea</a>
+									</div>
+								</section>
+								<!-- Footer 7 -->
+									<footer class="pt-8 pb-12 bg-lightblue">
+										<div class="container">
+											<div class="row">
+												<div class="mb-8 mb-md-0 col-lg-6 col-xl-6">
+													<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/reverse.png"></span></a>
+													<p class="fs-5">Independent research, photojournalism and creative practice for social and environmental justice.</p>
+													<p class="fs-5">Just Evidence Ltd. <br>All rights reserved.</p>
+													<p class="fs-5">Registered company number: 17558104</p>
+													<p class="fs-5">Registered company address: 4 Penchwintan Terrace, Bangor, LL57 2AQ, UK</p>
+													<a href="#"><p class="fs-5 me-xxl-4">Privacy policy</p></a>
+													<a href="#"><p class="fs-5">Cookie policy</p></a>
+												</div>
+												<div class="footer-links col-4 col-lg-2"><h5 class="mb-4">Explore</h5>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="training.html">Training</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+<div class="footer-links col-8 col-lg-4"><h5 class="mb-4">Our practice</h5>
+<a href="services.html#evidence_synthesis">Evidence synthesis</a>
+<a href="services.html#rapid_evidence_landscaping">Evidence mapping</a>
+<a href="about.html#co-production">Co-production of knowledge</a>
+<a href="services.html#documentary_photography">Documentary photography</a>
+</div>
+
+											</div>
+											<p class="fs-5 mb-0 mt-lg-0 mt-6">Copyright © 2027 Neal Haddaway</p>
+										</div>
+									</footer>
+
+		<!-- Bootstrap JS -->
+		<script src="js/bootstrap.js"></script>
+
+		<!-- AOS 3.0.0-beta.6 plugin JS (Animations) -->
+		
+		
+		<!-- Startup JS (Custom js for all blocks) - Remove ".min" if you want to edit a JS code -->
+		
+
+	</body>
+</html>

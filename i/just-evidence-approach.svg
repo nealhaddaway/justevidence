@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 680" role="img" aria-labelledby="title desc">
+<title id="title">Research, creativity and action</title><desc id="desc">Three equal overlapping circles representing research, creativity and action, united by social and environmental justice.</desc>
+<g fill-opacity=".32">
+<circle cx="255" cy="240" r="220" fill="#92b5a5"/>
+<circle cx="505" cy="240" r="220" fill="#aaaed0"/>
+<circle cx="380" cy="456.506" r="220" fill="#dfbd94"/>
+</g>
+<g fill="none" stroke="#243b37" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M162 132h64M169 132v-19h13v19m7 0V99h13v33m7 0V85h13v47"/>
+<rect x="539" y="98" width="54" height="36" rx="5"/><path d="M550 98l5-9h21l6 9"/><circle cx="566" cy="116" r="11"/>
+<circle cx="380" cy="478" r="9"/><circle cx="357" cy="484" r="6"/><circle cx="403" cy="484" r="6"/><path d="M365 513v-5a15 15 0 0 1 30 0v5zM360 513h-14v-5a11 11 0 0 1 14-10M400 513h14v-5a11 11 0 0 0-14-10"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#233b35">
+<g font-size="29" font-weight="700"><text x="194" y="174">Research</text><text x="566" y="174">Creativity</text><text x="380" y="552">Action</text></g>
+<g font-size="20"><text x="194" y="207">Evidence synthesis</text><text x="194" y="234">Methodology</text><text x="194" y="261">Data and analysis</text><text x="566" y="207">Documentary</text><text x="566" y="234">Storytelling</text><text x="566" y="261">Visual methods</text><text x="380" y="584">Policy and practice</text><text x="380" y="611">Collective action</text></g>
+</g>
+<circle cx="380" cy="312.169" r="99" fill="#405b50"/>
+<g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle"><text x="380" y="291">Social and</text><text x="380" y="318">environmental</text><text x="380" y="345">justice</text></g>
+</svg>
