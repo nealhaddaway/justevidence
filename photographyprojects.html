@@ -1,216 +1,106 @@
 <!DOCTYPE html>
-<html  lang="en">
-	<head>
-		<meta charset="utf-8" >
-		<title>Photography Projects</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link rel="icon" href="i/mark.svg">
-		<!-- AOS 3.0.0-beta.6 plugin CSS (Animations) -->
-		
-		<!-- Google Fonts -->
-		
-		<!-- Startup CSS + Bootstrap CSS (Styles for all blocks) - Remove ".min" if you want to edit a css code -->
-		<link href="css/styles.min.css" rel="stylesheet" />
-		<!-- jQuery 3.6.0 (uncomment line below if you need jQuery) -->
-		<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> -->
-		<!-- Open graph settings (social networks sharing settings) -->
-		<meta name='twitter:card' content='summary_large_image'>
-		<!-- Open graph settings end -->
-	<link rel="stylesheet" href="css/brand.css"></head> 
-	<body class="photographyprojects">
 
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Photography Projects</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="i/mark.svg" rel="icon"/>
+<!-- AOS 3.0.0-beta.6 plugin CSS (Animations) -->
+<!-- Google Fonts -->
+<!-- Startup CSS + Bootstrap CSS (Styles for all blocks) - Remove ".min" if you want to edit a css code -->
+<link href="css/styles.min.css" rel="stylesheet"/>
+<!-- jQuery 3.6.0 (uncomment line below if you need jQuery) -->
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> -->
+<!-- Open graph settings (social networks sharing settings) -->
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- Open graph settings end -->
+<link href="css/brand.css" rel="stylesheet"/><style>
+.photo-portfolio{color:#332D28;background:#fff}.photo-portfolio section{background:#fff!important}.photo-intro{padding:clamp(36px,6vw,90px) 0}.photo-intro h1{font-size:clamp(38px,5vw,72px);line-height:1.08;max-width:20ch}.photo-intro p,.photo-copy p,.photo-close p{font-size:clamp(18px,1.5vw,22px);line-height:1.6;max-width:68ch}.photo-kicker{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#655e58;margin-bottom:14px}.photo-index{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:24px}.photo-portfolio a:not(.btn){color:#332D28;text-decoration:underline;text-decoration-color:#85ad98;text-underline-offset:5px}.photo-project{scroll-margin-top:100px;padding-bottom:clamp(64px,9vw,140px)}.photo-lead{margin:0;width:100%;background:#332D28}.photo-lead img{display:block;width:100%;height:clamp(340px,68svh,820px);object-fit:cover}.photo-editorial{max-width:1000px;margin:auto;padding:clamp(36px,5vw,64px) 24px}.photo-editorial h2{font-size:clamp(38px,5.5vw,76px);line-height:1.06;margin:0 0 24px}.photo-copy p{margin-bottom:1em}.photo-outputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}.photo-outputs img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#fff}.photo-outputs h4{font-size:20px;margin-top:12px}.photo-output-wrap{padding-top:64px}.photo-close{padding:64px 0;background:#fff!important}@media(max-width:700px){.photo-lead img{height:55svh;min-height:280px}.photo-outputs{grid-template-columns:1fr}.photo-editorial{padding-inline:24px}}
+
+.photo-grid{width:min(calc(100% - 48px),952px);margin:0 auto;display:grid;gap:10px}.photo-grid-row{display:flex;gap:10px;align-items:stretch}.photo-grid .photo-tile{display:block;flex:var(--ratio) 1 0;min-width:0;overflow:hidden;text-decoration:none;cursor:zoom-in}.photo-tile img{display:block;width:100%;height:auto;aspect-ratio:var(--ratio);object-fit:contain}.photo-tile:focus-visible{outline:3px solid #72c1c3;outline-offset:3px}.photo-copy p:first-child{font-size:clamp(21px,2vw,27px);line-height:1.45}.photo-lightbox{border:0;padding:0;margin:auto;width:100%;height:100%;max-width:none;max-height:none;background:#fff;color:#332D28;overflow:hidden}.photo-lightbox[open]{display:grid;grid-template-rows:56px minmax(0,1fr) 52px;animation:photo-fade .22s ease}.photo-lightbox::backdrop{background:#fff}.photo-lightbox header,.photo-lightbox footer{display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:#fff}.photo-lightbox button{background:none;border:0;color:#332D28;font-size:24px;min-width:44px;min-height:44px;cursor:pointer}.photo-lightbox img{width:100%;height:100%;min-height:0;object-fit:contain;padding:0 16px}.photo-lightbox .lb-count{font-size:15px}.photo-lightbox .lb-caption{font-size:15px;text-align:center;flex:1}.photo-lightbox button:focus-visible{outline:2px solid #332D28}@keyframes photo-fade{from{opacity:0}to{opacity:1}}@media(max-width:600px){.photo-grid{width:calc(100% - 32px);gap:8px}.photo-grid-row{gap:8px}.photo-lightbox img{padding:0 4px}}@media(prefers-reduced-motion:reduce){.photo-lightbox[open]{animation:none}}
+</style><style>
+/* Compact editorial diptychs: alternating visual emphasis, consistent gutters. */
+.photo-portfolio .photo-grid{width:min(calc(100% - 48px),900px);gap:12px;}
+.photo-portfolio .photo-grid-row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;height:clamp(170px,28vw,310px);}
+.photo-portfolio .photo-grid-row:nth-child(even){grid-template-columns:minmax(0,2fr) minmax(0,3fr);}
+.photo-portfolio .photo-grid-row .photo-tile{min-height:0;display:block;}
+.photo-portfolio .photo-grid-row .photo-tile img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center;}
+@media(max-width:600px){.photo-portfolio .photo-grid{width:calc(100% - 32px);gap:8px}.photo-portfolio .photo-grid-row{gap:8px;height:clamp(110px,34vw,200px)}}
+</style><style>.photo-outputs.photo-outputs-pair{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}.photo-outputs-pair img{object-fit:contain;aspect-ratio:3/2}@media(max-width:700px){.photo-outputs.photo-outputs-pair{grid-template-columns:1fr}}</style><style>
+/* Shared publication-card geometry across all projects. */
+.photo-portfolio .photo-output-wrap{width:min(calc(100% - 48px),900px);max-width:900px;margin-inline:auto;padding-inline:0;}
+.photo-portfolio .photo-outputs,.photo-portfolio .photo-outputs.photo-outputs-pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:none;align-items:start;}
+.photo-portfolio .photo-outputs article{min-width:0;margin:0;padding:0;display:flex;flex-direction:column;align-items:stretch;gap:12px;}
+.photo-portfolio .photo-output-thumb{display:flex;align-items:flex-end;justify-content:flex-start;width:100%;height:clamp(130px,20vw,220px);text-decoration:none;}
+.photo-portfolio .photo-output-thumb img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;aspect-ratio:auto;object-fit:contain;object-position:left bottom;margin:0;}
+.photo-portfolio .photo-output-thumb img.photo-protocol-thumb{border:1px solid #d4d0cc;box-sizing:border-box;}
+.photo-portfolio .photo-outputs h4{font-size:20px;line-height:1.3;margin:0;padding:0;text-align:left;}
+@media(max-width:700px){.photo-portfolio .photo-outputs,.photo-portfolio .photo-outputs.photo-outputs-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.photo-portfolio .photo-output-thumb{height:clamp(100px,28vw,190px)}}
+@media(max-width:420px){.photo-portfolio .photo-output-wrap{width:calc(100% - 32px)}.photo-portfolio .photo-outputs,.photo-portfolio .photo-outputs.photo-outputs-pair{grid-template-columns:1fr;gap:28px}.photo-portfolio .photo-output-thumb{height:210px}}
+</style><style>
+/* Uniform publication thumbnail crops, independent of source dimensions. */
+.photo-portfolio .photo-outputs .photo-output-thumb{display:block;width:100%;height:auto;aspect-ratio:4/3;overflow:hidden;}
+.photo-portfolio .photo-outputs .photo-output-thumb img{display:block;width:100%;height:100%;max-width:none;max-height:none;aspect-ratio:auto;object-fit:cover;object-position:center;margin:0;}
+.photo-portfolio .photo-outputs .photo-output-thumb img[src$="output-new-climate.webp"]{object-position:center top;}
+.photo-portfolio .photo-outputs .photo-output-thumb img.photo-protocol-thumb{border:0;}
+.photo-portfolio .photo-output-thumb:has(.photo-protocol-thumb){border:1px solid #d4d0cc;box-sizing:border-box;}
+</style>
+</head>
+<body class="photographyprojects">
 <!-- Navigation 2 -->
-	<nav class="bg-bg-3 sticky-top py-4 py-lg-7">
-		<div class="d-block d-lg-none">
-			<div class="container">
-				<div class="row align-items-center">
-					<div class="col-3">
-						<a class="btn btn-width-equal-height d-lg-none rounded-circle custom-mobile-nav-btn" data-bs-toggle="offcanvas" data-bs-target="#custom-id-efynlemm"><svg width="20" height="20" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="fill-light-1"><path d="M2.00016 5.33333H14.0002C14.177 5.33333 14.3465 5.2631 14.4716 5.13807C14.5966 5.01305 14.6668 4.84348 14.6668 4.66667C14.6668 4.48986 14.5966 4.32029 14.4716 4.19526C14.3465 4.07024 14.177 4 14.0002 4H2.00016C1.82335 4 1.65378 4.07024 1.52876 4.19526C1.40373 4.32029 1.3335 4.48986 1.3335 4.66667C1.3335 4.84348 1.40373 5.01305 1.52876 5.13807C1.65378 5.2631 1.82335 5.33333 2.00016 5.33333ZM14.0002 10.6667H2.00016C1.82335 10.6667 1.65378 10.7369 1.52876 10.8619C1.40373 10.987 1.3335 11.1565 1.3335 11.3333C1.3335 11.5101 1.40373 11.6797 1.52876 11.8047C1.65378 11.9298 1.82335 12 2.00016 12H14.0002C14.177 12 14.3465 11.9298 14.4716 11.8047C14.5966 11.6797 14.6668 11.5101 14.6668 11.3333C14.6668 11.1565 14.5966 10.987 14.4716 10.8619C14.3465 10.7369 14.177 10.6667 14.0002 10.6667ZM14.0002 7.33333H2.00016C1.82335 7.33333 1.65378 7.40357 1.52876 7.5286C1.40373 7.65362 1.3335 7.82319 1.3335 8C1.3335 8.17681 1.40373 8.34638 1.52876 8.4714C1.65378 8.59643 1.82335 8.66667 2.00016 8.66667H14.0002C14.177 8.66667 14.3465 8.59643 14.4716 8.4714C14.5966 8.34638 14.6668 8.17681 14.6668 8C14.6668 7.82319 14.5966 7.65362 14.4716 7.5286C14.3465 7.40357 14.177 7.33333 14.0002 7.33333Z"></path></svg></a>
-					</div>
-					<div class="col-6 text-center">
-						<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/brand.png"></span></a>
-					</div>
-					<div class="col-3">
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="offcanvas offcanvas-start bg-bg-3" id="custom-id-efynlemm" aria-hidden="true">
-			<div class="offcanvas-header">
-				<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/brand.png"></span></a>
-				<a class="btn btn-sm btn-width-equal-height btn-bg-3" data-bs-dismiss="offcanvas"><svg width="24" height="24" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="fill-dark-2"><path d="M8.9398 8L13.1398 3.80667C13.2653 3.68113 13.3359 3.51087 13.3359 3.33333C13.3359 3.1558 13.2653 2.98554 13.1398 2.86C13.0143 2.73447 12.844 2.66394 12.6665 2.66394C12.4889 2.66394 12.3187 2.73447 12.1931 2.86L7.9998 7.06L3.80646 2.86C3.68093 2.73447 3.51066 2.66394 3.33313 2.66394C3.1556 2.66394 2.98533 2.73447 2.8598 2.86C2.73426 2.98554 2.66374 3.1558 2.66374 3.33333C2.66374 3.51087 2.73426 3.68113 2.8598 3.80667L7.0598 8L2.8598 12.1933C2.79731 12.2553 2.74771 12.329 2.71387 12.4103C2.68002 12.4915 2.6626 12.5787 2.6626 12.6667C2.6626 12.7547 2.68002 12.8418 2.71387 12.9231C2.74771 13.0043 2.79731 13.078 2.8598 13.14C2.92177 13.2025 2.99551 13.2521 3.07675 13.2859C3.15798 13.3198 3.24512 13.3372 3.33313 13.3372C3.42114 13.3372 3.50827 13.3198 3.58951 13.2859C3.67075 13.2521 3.74449 13.2025 3.80646 13.14L7.9998 8.94L12.1931 13.14C12.2551 13.2025 12.3288 13.2521 12.4101 13.2859C12.4913 13.3198 12.5785 13.3372 12.6665 13.3372C12.7545 13.3372 12.8416 13.3198 12.9228 13.2859C13.0041 13.2521 13.0778 13.2025 13.1398 13.14C13.2023 13.078 13.2519 13.0043 13.2857 12.9231C13.3196 12.8418 13.337 12.7547 13.337 12.6667C13.337 12.5787 13.3196 12.4915 13.2857 12.4103C13.2519 12.329 13.2023 12.2553 13.1398 12.1933L8.9398 8Z"></path></svg></a>
-			</div>
-			<div class="offcanvas-body"><div><a href="index.html" class="fw-bold text-dark-1 py-2 d-inline-block">Home</a></div><div><a href="training.html" class="fw-bold text-dark-1 py-2 d-inline-block">Training</a></div><div><a href="services.html" class="fw-bold text-dark-1 py-2 d-inline-block">Services</a></div><div><a href="projects.html" class="fw-bold text-dark-1 py-2 d-inline-block">Projects</a></div><div><a href="about.html" class="fw-bold text-dark-1 py-2 d-inline-block">About</a></div><div><a href="contact.html" class="fw-bold text-dark-1 py-2 d-inline-block">Contact</a></div></div>
-		</div>
-		<div class="d-none d-lg-block">
-			<div class="container">
-				<div class="row justify-content-between align-items-center">
-					<div class="col-2">
-						<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/brand.png"></span> </a>
-					</div>
-					<div class="col-8 d-flex justify-content-end">
-						<a href="index.html" class="fw-bold mx-4 text-dark-1">Home</a>
-						<a href="training.html" class="fw-bold mx-4 text-dark-1" draggable="true">Training</a>
-						<a href="services.html" class="fw-bold mx-4 text-dark-1">Services</a>
-						<a href="projects.html" class="fw-bold text-dark-1 ms-4">Projects</a>
-						<a href="about.html" class="fw-bold text-dark-1 ms-4">About</a>
-						<a href="contact.html" class="fw-bold text-dark-1 ms-4">Contact</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</nav>
-	<!-- Content 2-->
-		<section class="text-center bg-bg-3 py-lg-10 py-5">
-			<div class="container">
-				<h2 class="m-xxl-8 m-md-4 display-4">Making visible the connections that<br>shape our world</h2>
-				<p class="fs-2 remove-br-sm">We use documentary photography, writing and collaborative creative practice to investigate complex social and environmental issues.</p>
-				<p class="fs-2 remove-br-sm">Combining scientific research with visual storytelling, our projects explore the relationships between people, places and systems, with a particular interest in food systems, environmental sustainability and social justice.</p>
-				<p class="fs-2 remove-br-sm">Our work seeks not only to document the world, but to develop new ways of understanding it, sharing knowledge and facilitating dialogue across communities, disciplines and sectors.</p>
-			</div>
-		</section>
-		<!-- Feature 6 -->
-			<section class="py-10 py-lg-20 bg-bg-3 text-center">
-				<img src="i/editor-demo-img.png" srcset="i/editor-demo-img@2x.png 2x" alt="" class="img-fluid" draggable="true">
-			</section>
-			<!-- Blog 10 -->
-				<section class="bg-bg-3 py-8" is="ostara">
-					<div class="container">
-						<div class="mb-xxl-12">
-							<hr>
-						</div>
-						<p>SHOWCASE</p>
-						<div class="row justify-content-center">
-							<div class="col-lg-12 mb-xxl-8">
-								<div class="row">
-									<div class="col-10">
-										<h1 class="mb-4 mb-md-8">The Salmon and the Tomato</h1>
-										<p class="fs-1 text-dark-1 fst-italic">Investigating the hidden connections and inequalities within our global food systems.</p>
-									</div>
-									<div class="col-2">
-										<img src="i/logo-2.png" alt="" class="img-fluid">
-									</div>
-								</div>
-								<p class="fs-1 text-dark-1">What connects salmon farming in northern Europe, declining fisheries in West Africa and the exploitation of migrant agricultural workers in southern Spain?</p>
-								<p class="fs-1 text-dark-1">The Salmon and the Tomato is a long-term interdisciplinary documentary project investigating the social, ecological and economic connections between two seemingly unrelated supermarket staples. Through fieldwork, investigative journalism, scientific research and photography, the project examines food imperialism and the unequal distribution of the costs and benefits of intensive food production.</p>
-								<p class="fs-1 text-dark-1">A central aim of the project is to make complex global interdependencies tangible through different forms of storytelling. Scientific publications, interactive data visualisations, documentary films, books, podcasts and immersive installations provide different entry points into the same interconnected story, reaching audiences across research, policy, education and civil society.</p>
-							</div>
-						</div>
-					</div>
-					<div class="container">
-						<div class="row justify-content-center">
-							<div class="col-md-9 col-lg-7 col-xl-6 col-xxl-5">
-							</div>
-							<img src="i/showcase-3-1.jpg" srcset="i/showcase-3-1@2x.jpg 2x" alt="" class="d-block w-100">
-						</div>
-						<div class="row mt-6">
-							<div class="col-6">
-								<img src="i/showcase-3-2.jpg" srcset="i/showcase-3-2@2x.jpg 2x" alt="" class="d-block w-100">
-							</div>
-							<div class="col-6">
-								<img src="i/showcase-3-3.jpg" srcset="i/showcase-3-3@2x.jpg 2x" alt="" class="d-block w-100">
-							</div>
-						</div>
-					</div>
-					<div class="container my-xxl-16">
-						<h2 class="mb-xxl-8">Key achievements:</h2>
-						<div class="row my-xxl-8">
-							<div class="mb-8 mb-lg-0 col-lg-4">
-								<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-									<circle cx="12" cy="14" r="8" fill="none">
-									</circle>
-									<path d="M12 10v4M9 2h6" fill="none">
-									</path>
-								</svg>
-								<h2 class="mb-4 mt-6">Systems thinking</h2>
-								<p class="mb-0 fs-1">Investigating connections across continents, commodities and communities.</p>
-							</div>
-							<div class="mb-8 mb-lg-0 col-lg-4">
-								<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-									<path d="M10 3C11.5 9 13 10.5 19 12C13 13.5 11.5 15 10 21C8.5 15 7 13.5 1 12C7 10.5 8.5 9 10 3Z" fill="none">
-									</path>
-									<circle cx="20" cy="4" r="2.5" fill="none">
-									</circle>
-								</svg>
-								<h2 class="mb-4 mt-6">Evidence-based storytelling</h2>
-								<p class="mb-0 fs-1">Bringing scientific research, investigative journalism and documentary photography together.</p>
-							</div>
-							<div class="col-lg-4">
-								<svg width="61" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stroke-dark-1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-									<circle cx="12" cy="5" r="3" fill="none">
-									</circle>
-									<circle cx="5" cy="19" r="3" fill="none">
-									</circle>
-									<circle cx="19" cy="19" r="3" fill="none">
-									</circle>
-									<path d="M12 8v4M5 16v-1a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v1" fill="none">
-									</path>
-								</svg>
-								<h2 class="mb-4 mt-6">Creative knowledge exchange</h2>
-								<p class="mb-0 fs-1">Developing shared resources that facilitate dialogue across audiences and disciplines.</p>
-							</div>
-						</div>
-					</div>
-					<div class="container">
-						<div class="row">
-							<h2 class="my-xxl-8">Featured outputs:</h2>
-							<div class="mb-8 mb-lg-0 d-flex col-lg-4">
-								<div class="w-100 px-4 py-12 bg-bg-2">
-									<img src="i/exhibition.jpg" alt="" class="img-fluid w-100">
-									<h2 class="fs-3 mb-4 mt-xxl-8">CONVIVIUM: Food Systems at the Limit</h2>
-									<p class="mb-0 remove-br-lg">An immersive multimedia installation at the TUM Architecture Museum in Munich, combining photography, film, sculpture, books and life-size reconstructions of spaces within the food supply chain.</p>
-									<a href="#" class="mt-xxl-16"></a>
-									<a class="btn btn-action-1" href="https://collectiveactionmap.github.io/commodity_case_explorer.html" target="_blank">Explore the exhibition</a>
-								</div>
-							</div>
-							<div class="mb-8 mb-lg-0 d-flex col-lg-4">
-								<div class="w-100 px-4 py-12 bg-bg-2">
-									<img src="i/tsattchildrensbook.png" alt="" class="img-fluid w-100">
-									<h2 class="fs-3 mb-4 mt-xxl-8">The Salmon and the Tomato — children's book</h2>
-									<p class="mb-0 remove-br-lg">An illustrated story introducing young readers to the interconnected social and environmental impacts of everyday food consumption, supported by educational resources.</p>
-									<a href="#" class="mt-xxl-16"></a>
-									<a class="btn btn-action-1" href="https://collectiveactionmap.github.io/evidence_atlas.html" target="_blank">Discover the book</a>
-								</div>
-							</div>
-							<div class="mb-8 mb-lg-0 d-flex col-lg-4">
-								<div class="w-100 px-4 py-12 bg-bg-2">
-									<img src="i/edibleempire.png" alt="" class="img-fluid w-100">
-									<h2 class="fs-3 mb-4 mt-xxl-8">Edible Empire - a podcast series about the hidden costs of our food</h2>
-									<p class="mb-0 remove-br-lg">A podcast exploring food imperialism, the hidden costs of our food and the structural inequalities underpinning global food systems.</p>
-									<a href="#" class="mt-xxl-16"></a>
-									<a class="btn btn-action-1" href="https://collectiveactionmap.github.io/evidence_atlas.html" target="_blank">Listen to the podcast</a>
-								</div>
-							</div>
-							<h2 class="mb-xxl-4 mt-xxl-8">Methodological expertise:</h2>
-							<p class="fs-1">Rapid landscaping · AI-assisted screening and extraction · Typology development · Grey literature · Knowledge exchange</p>
-						</div>
-					</div>
-				</section>
-				<!-- Content 2-->
-					<section class="text-center bg-bg-3 py-xxl-8">
-						<div class="container">
-							<div class="mb-xxl-16">
-								<hr>
-							</div>
-							<h2 class="display-5 mb-6">What could we explore together?</h2>
-							<p class="fs-2 remove-br-sm mb-xxl-4">We welcome opportunities to work with people and organisations seeking to better understand<br> complex social and environmental challenges.</p>
-							<p class="fs-2 remove-br-sm mb-0">Whether through evidence synthesis, methodological innovation or creative storytelling, we are interested <br>in developing collaborative projects that contribute to meaningful change.</p>
-							<a href="contact.html" class="btn btn-action-1 m-xxl-8">Discuss an idea</a>
-						</div>
-					</section>
-					<!-- Footer 7 -->
-						<footer class="pt-8 pb-12 bg-lightblue">
-							<div class="container">
-								<div class="row">
-									<div class="mb-8 mb-md-0 col-lg-6 col-xl-6">
-										<a href="index.html"><span class="signature"><img class="brand" alt="Just Evidence" src="i/reverse.png"></span></a>
-										<p class="fs-5">Independent research, photojournalism and creative practice for social and environmental justice.</p>
-										<p class="fs-5">Just Evidence Ltd. <br>All rights reserved.</p>
-										<p class="fs-5">Registered company number: 17558104</p>
-										<p class="fs-5">Registered company address: 4 Penchwintan Terrace, Bangor, LL57 2AQ, UK</p>
-										<a href="privacy.html"><p class="fs-5 me-xxl-4">Privacy policy</p></a>
-									</div>
-									<div class="footer-links col-4 col-lg-2"><h5 class="mb-4">Explore</h5>
+<nav class="bg-bg-3 sticky-top py-4 py-lg-7">
+<div class="d-block d-lg-none">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-3">
+<a class="btn btn-width-equal-height d-lg-none rounded-circle custom-mobile-nav-btn" data-bs-target="#custom-id-efynlemm" data-bs-toggle="offcanvas"><svg class="fill-light-1" fill="none" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M2.00016 5.33333H14.0002C14.177 5.33333 14.3465 5.2631 14.4716 5.13807C14.5966 5.01305 14.6668 4.84348 14.6668 4.66667C14.6668 4.48986 14.5966 4.32029 14.4716 4.19526C14.3465 4.07024 14.177 4 14.0002 4H2.00016C1.82335 4 1.65378 4.07024 1.52876 4.19526C1.40373 4.32029 1.3335 4.48986 1.3335 4.66667C1.3335 4.84348 1.40373 5.01305 1.52876 5.13807C1.65378 5.2631 1.82335 5.33333 2.00016 5.33333ZM14.0002 10.6667H2.00016C1.82335 10.6667 1.65378 10.7369 1.52876 10.8619C1.40373 10.987 1.3335 11.1565 1.3335 11.3333C1.3335 11.5101 1.40373 11.6797 1.52876 11.8047C1.65378 11.9298 1.82335 12 2.00016 12H14.0002C14.177 12 14.3465 11.9298 14.4716 11.8047C14.5966 11.6797 14.6668 11.5101 14.6668 11.3333C14.6668 11.1565 14.5966 10.987 14.4716 10.8619C14.3465 10.7369 14.177 10.6667 14.0002 10.6667ZM14.0002 7.33333H2.00016C1.82335 7.33333 1.65378 7.40357 1.52876 7.5286C1.40373 7.65362 1.3335 7.82319 1.3335 8C1.3335 8.17681 1.40373 8.34638 1.52876 8.4714C1.65378 8.59643 1.82335 8.66667 2.00016 8.66667H14.0002C14.177 8.66667 14.3465 8.59643 14.4716 8.4714C14.5966 8.34638 14.6668 8.17681 14.6668 8C14.6668 7.82319 14.5966 7.65362 14.4716 7.5286C14.3465 7.40357 14.177 7.33333 14.0002 7.33333Z"></path></svg></a>
+</div>
+<div class="col-6 text-center">
+<a href="index.html"><span class="signature"><img alt="Just Evidence" class="brand" src="i/brand.png"/></span></a>
+</div>
+<div class="col-3">
+</div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="offcanvas offcanvas-start bg-bg-3" id="custom-id-efynlemm">
+<div class="offcanvas-header">
+<a href="index.html"><span class="signature"><img alt="Just Evidence" class="brand" src="i/brand.png"/></span></a>
+<a class="btn btn-sm btn-width-equal-height btn-bg-3" data-bs-dismiss="offcanvas"><svg class="fill-dark-2" fill="none" height="24" viewbox="0 0 16 16" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M8.9398 8L13.1398 3.80667C13.2653 3.68113 13.3359 3.51087 13.3359 3.33333C13.3359 3.1558 13.2653 2.98554 13.1398 2.86C13.0143 2.73447 12.844 2.66394 12.6665 2.66394C12.4889 2.66394 12.3187 2.73447 12.1931 2.86L7.9998 7.06L3.80646 2.86C3.68093 2.73447 3.51066 2.66394 3.33313 2.66394C3.1556 2.66394 2.98533 2.73447 2.8598 2.86C2.73426 2.98554 2.66374 3.1558 2.66374 3.33333C2.66374 3.51087 2.73426 3.68113 2.8598 3.80667L7.0598 8L2.8598 12.1933C2.79731 12.2553 2.74771 12.329 2.71387 12.4103C2.68002 12.4915 2.6626 12.5787 2.6626 12.6667C2.6626 12.7547 2.68002 12.8418 2.71387 12.9231C2.74771 13.0043 2.79731 13.078 2.8598 13.14C2.92177 13.2025 2.99551 13.2521 3.07675 13.2859C3.15798 13.3198 3.24512 13.3372 3.33313 13.3372C3.42114 13.3372 3.50827 13.3198 3.58951 13.2859C3.67075 13.2521 3.74449 13.2025 3.80646 13.14L7.9998 8.94L12.1931 13.14C12.2551 13.2025 12.3288 13.2521 12.4101 13.2859C12.4913 13.3198 12.5785 13.3372 12.6665 13.3372C12.7545 13.3372 12.8416 13.3198 12.9228 13.2859C13.0041 13.2521 13.0778 13.2025 13.1398 13.14C13.2023 13.078 13.2519 13.0043 13.2857 12.9231C13.3196 12.8418 13.337 12.7547 13.337 12.6667C13.337 12.5787 13.3196 12.4915 13.2857 12.4103C13.2519 12.329 13.2023 12.2553 13.1398 12.1933L8.9398 8Z"></path></svg></a>
+</div>
+<div class="offcanvas-body"><div><a class="fw-bold text-dark-1 py-2 d-inline-block" href="index.html">Home</a></div><div><a class="fw-bold text-dark-1 py-2 d-inline-block" href="training.html">Training</a></div><div><a class="fw-bold text-dark-1 py-2 d-inline-block" href="services.html">Services</a></div><div><a class="fw-bold text-dark-1 py-2 d-inline-block" href="projects.html">Projects</a></div><div><a class="fw-bold text-dark-1 py-2 d-inline-block" href="about.html">About</a></div><div><a class="fw-bold text-dark-1 py-2 d-inline-block" href="contact.html">Contact</a></div></div>
+</div>
+<div class="d-none d-lg-block">
+<div class="container">
+<div class="row justify-content-between align-items-center">
+<div class="col-2">
+<a href="index.html"><span class="signature"><img alt="Just Evidence" class="brand" src="i/brand.png"/></span> </a>
+</div>
+<div class="col-8 d-flex justify-content-end">
+<a class="fw-bold mx-4 text-dark-1" href="index.html">Home</a>
+<a class="fw-bold mx-4 text-dark-1" draggable="true" href="training.html">Training</a>
+<a class="fw-bold mx-4 text-dark-1" href="services.html">Services</a>
+<a class="fw-bold text-dark-1 ms-4" href="projects.html">Projects</a>
+<a class="fw-bold text-dark-1 ms-4" href="about.html">About</a>
+<a class="fw-bold text-dark-1 ms-4" href="contact.html">Contact</a>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<main class="photo-portfolio"><section class="photo-intro"><div class="container"><p class="photo-kicker">Documentary photography &amp; creative practice</p><h1>Making visible the connections that shape our world</h1><p>Through documentary photography, writing and collaborative creative practice, we investigate the relationships between people, places and systems, exploring social and environmental justice.</p><div class="photo-index"><a href="#tsatt">The Salmon and the Tomato</a><a href="#commensality">Commensality</a><a href="#world-of-wounds">World of Wounds</a></div></div></section><section class="photo-project" id="tsatt"><figure class="photo-lead"><img alt="Aerial view of the greenhouse landscape in Almería" src="i/seaofplastic.jpg"/></figure><div class="photo-editorial"><p class="photo-kicker">01 / Food systems</p><h2>The Salmon and the Tomato</h2><div class="photo-copy"><p>What connects a salmon farm in northern Europe with a tomato grown beneath the plastic greenhouses of southern Spain? Part of the answer lies thousands of kilometres away, along the coast of West Africa.</p><p>The Salmon and the Tomato traces the relationships between seemingly disconnected food supply chains, following fish from West African waters into the production of feed for farmed salmon, and exploring the lives of migrant workers in one of Europe’s most intensive agricultural landscapes.</p><p>Through documentary photography, scientific research and investigative journalism, the project examines how the environmental and social costs of producing our food are distributed across borders, communities and ecosystems. From marine pollution to the exploitation of migrant labour, it explores the concept of food imperialism through the landscapes and lives that lie behind two familiar items on our supermarket shelves.</p><p><a href="https://thesalmonandthetomato.org/" rel="noopener noreferrer" target="_blank">Explore the project ↗</a></p></div></div><div aria-label="TSATT image gallery" class="photo-grid"><div class="photo-grid-row"><a aria-label="Enlarge: Vessel at sea" class="photo-tile" href="i/salmonfeed.jpg" style="--ratio:1.000000"><img alt="Vessel at sea" height="1092" loading="lazy" src="i/salmonfeed.jpg" width="1092"/></a><a aria-label="Enlarge: Housing in the greenhouse landscape" class="photo-tile" href="i/asentamiento.jpg" style="--ratio:1.000000"><img alt="Housing in the greenhouse landscape" height="1092" loading="lazy" src="i/asentamiento.jpg" width="1092"/></a></div><div class="photo-grid-row"><a aria-label="Enlarge: Aerial view of workers and greenhouse crops" class="photo-tile" href="i/labour3a.webp" style="--ratio:1.779359"><img alt="Aerial view of workers and greenhouse crops" height="843" loading="lazy" src="i/labour3a.webp" width="1500"/></a><a aria-label="Enlarge: Salmon farm in a coastal landscape" class="photo-tile" href="i/dji202504251421080906d.webp" style="--ratio:1.779817"><img alt="Salmon farm in a coastal landscape" height="1090" loading="lazy" src="i/dji202504251421080906d.webp" width="1940"/></a></div><div class="photo-grid-row"><a aria-label="Enlarge: Salmon swimming inside a net pen" class="photo-tile" href="i/dji202504260956030930d-1766601425.webp" style="--ratio:1.000000"><img alt="Salmon swimming inside a net pen" height="1092" loading="lazy" src="i/dji202504260956030930d-1766601425.webp" width="1092"/></a><a aria-label="Enlarge: Informal dwelling beside greenhouses" class="photo-tile" href="i/NRH_6741-Pano.webp" style="--ratio:1.777251"><img alt="Informal dwelling beside greenhouses" height="844" loading="lazy" src="i/NRH_6741-Pano.webp" width="1500"/></a></div></div><div class="container photo-output-wrap"><h3>Selected outputs</h3><div class="photo-outputs"><article><a class="photo-output-thumb" href="https://thesalmonandthetomato.org/experience.html#exhibition" rel="noopener noreferrer" target="_blank"><img alt="CONVIVIUM: Food Systems at the Limit" loading="lazy" src="i/exhibition.jpg"/></a><h4><a href="https://thesalmonandthetomato.org/experience.html#exhibition" rel="noopener noreferrer" target="_blank">CONVIVIUM: Food Systems at the Limit ↗</a></h4></article><article><a class="photo-output-thumb" href="https://thesalmonandthetomato.org/books.html#childrensbook" rel="noopener noreferrer" target="_blank"><img alt="The Salmon and the Tomato — children’s book" loading="lazy" src="i/tsattchildrensbook.png"/></a><h4><a href="https://thesalmonandthetomato.org/books.html#childrensbook" rel="noopener noreferrer" target="_blank">The Salmon and the Tomato — children’s book ↗</a></h4></article><article><a class="photo-output-thumb" href="https://thesalmonandthetomato.org/edibleempirepodcast.html" rel="noopener noreferrer" target="_blank"><img alt="Edible Empire podcast" loading="lazy" src="i/edibleempire.png"/></a><h4><a href="https://thesalmonandthetomato.org/edibleempirepodcast.html" rel="noopener noreferrer" target="_blank">Edible Empire podcast ↗</a></h4></article></div></div></section><section class="photo-project" id="commensality"><figure class="photo-lead"><img alt="Hands preparing couscous together" src="i/NRH_8618.webp"/></figure><div class="photo-editorial"><p class="photo-kicker">02 / Food sharing and solidarity</p><h2>Commensality</h2><div class="photo-copy"><p>During Ramadan, Mariem and her friends gather in one house to eat. Each prepares something different, and the dishes are laid out together. But the sharing extends well beyond festivals: every day, ingredients are exchanged, meals are prepared for friends when money is tight, and families look after one another when someone is sick.</p><p>Set among the greenhouse landscapes of Almería, southern Spain, Commensality explores the role of preparing and sharing food in the lives of migrant agricultural workers.</p><p>Against a backdrop of precarious employment, inadequate housing and social exclusion, the project looks at the intimate, everyday practices through which people sustain friendships, express care and create a sense of belonging. Through photography and personal accounts, it explores food not simply as sustenance, but as a means of maintaining relationships across cultures, distances and generations.</p><p>A participatory recipe book forms part of the research project, bringing together recipes and personal accounts to explore the significance of food sharing. The book also serves as a boundary object: a familiar, tangible means of connecting the experiences of migrant workers with wider audiences and opening conversations about migration, care and solidarity.</p></div></div><div aria-label="Commensality image gallery" class="photo-grid"><div class="photo-grid-row"><a aria-label="Enlarge: Preparing chicken tagines" class="photo-tile" href="i/NRH_7717.webp" style="--ratio:1.500366"><img alt="Preparing chicken tagines" height="1365" loading="lazy" src="i/NRH_7717.webp" width="2048"/></a><a aria-label="Enlarge: A shared dish" class="photo-tile" href="i/thieboudienne.jpg" style="--ratio:1.500000"><img alt="A shared dish" height="728" loading="lazy" src="i/thieboudienne.jpg" width="1092"/></a></div><div class="photo-grid-row"><a aria-label="Enlarge: Pots and kettle on a gas stove" class="photo-tile" href="i/NRH_1033.webp" style="--ratio:1.500366"><img alt="Pots and kettle on a gas stove" height="1365" loading="lazy" src="i/NRH_1033.webp" width="2048"/></a><a aria-label="Enlarge: People sharing food around a table" class="photo-tile" href="i/NRH_8513-2.webp" style="--ratio:1.500366"><img alt="People sharing food around a table" height="1365" loading="lazy" src="i/NRH_8513-2.webp" width="2048"/></a></div><div class="photo-grid-row"><a aria-label="Enlarge: A tortilla presented on a plate" class="photo-tile" href="i/NRH_5238.webp" style="--ratio:1.500366"><img alt="A tortilla presented on a plate" height="1365" loading="lazy" src="i/NRH_5238.webp" width="2048"/></a><a aria-label="Enlarge: Cooking a tagine" class="photo-tile" href="i/tagine.jpg" style="--ratio:1.000000"><img alt="Cooking a tagine" height="750" loading="lazy" src="i/tagine.jpg" width="750"/></a></div></div><div class="container photo-output-wrap"><h3>Selected outputs</h3><div class="photo-outputs photo-outputs-pair"><article><a class="photo-output-thumb" href="https://thesalmonandthetomato.org/books.html#recipebook" rel="noopener noreferrer" target="_blank"><img alt="Commensality — participatory recipe book" loading="lazy" src="i/output-recipe-book.webp"/></a><h4><a href="https://thesalmonandthetomato.org/books.html#recipebook" rel="noopener noreferrer" target="_blank">Commensality — participatory recipe book ↗</a></h4></article><article><a class="photo-output-thumb" href="https://www.researchgate.net/publication/385281500_Food_and_place_-_agricultural_migrant_workers'_relationships_with_food_and_cooking_a_photo-elicitation_protocol" rel="noopener noreferrer" target="_blank"><img alt="Food and place — a photo-elicitation protocol" class="photo-protocol-thumb" loading="lazy" src="i/output-research-protocol.webp"/></a><h4><a href="https://www.researchgate.net/publication/385281500_Food_and_place_-_agricultural_migrant_workers'_relationships_with_food_and_cooking_a_photo-elicitation_protocol" rel="noopener noreferrer" target="_blank">Food and place — a photo-elicitation protocol ↗</a></h4></article></div></div></section><section class="photo-project" id="world-of-wounds"><figure class="photo-lead"><img alt="Seabird held in a person’s hands" src="i/worldofwounds.jpg"/></figure><div class="photo-editorial"><p class="photo-kicker">03 / Documentary photography</p><h2>World of Wounds</h2><div class="photo-copy"><p>What does it mean to spend your working life documenting the disappearance of the things you love?</p><p>On Lord Howe Island, in the Tasman Sea, environmental researchers study the effects of marine plastic pollution on seabirds. Their work brings them into intimate contact with both the extraordinary beauty of the natural world and the damage being done to it.</p><p>Taking its title from the writing of ecologist Aldo Leopold, World of Wounds explores the emotional dimensions of environmental science. Combining documentary photography, personal reflection and conversations with researchers, the project considers the tension between scientific objectivity and emotional attachment, the experience of ecological grief, and the possibility of finding joy amid environmental destruction.</p><p>It is a story about the people who bear witness to ecological change, and what it takes to keep doing so.</p></div></div><div aria-label="World of Wounds image gallery" class="photo-grid"><div class="photo-grid-row"><a aria-label="Enlarge: Aerial view of Lord Howe Island" class="photo-tile" href="i/world-of-wounds-1.webp" style="--ratio:1.500366"><img alt="Aerial view of Lord Howe Island" height="1365" loading="lazy" src="i/world-of-wounds-1.webp" width="2048"/></a><a aria-label="Enlarge: Road sign warning of mutton birds" class="photo-tile" href="i/world-of-wounds-2.webp" style="--ratio:1.500938"><img alt="Road sign warning of mutton birds" height="1066" loading="lazy" src="i/world-of-wounds-2.webp" width="1600"/></a></div><div class="photo-grid-row"><a aria-label="Enlarge: Seabird chick among branches" class="photo-tile" href="i/world-of-wounds-3.webp" style="--ratio:1.500938"><img alt="Seabird chick among branches" height="1066" loading="lazy" src="i/world-of-wounds-3.webp" width="1600"/></a><a aria-label="Enlarge: Close-up of a seabird’s webbed foot held in hands" class="photo-tile" href="i/world-of-wounds-4.webp" style="--ratio:1.500938"><img alt="Close-up of a seabird’s webbed foot held in hands" height="1066" loading="lazy" src="i/world-of-wounds-4.webp" width="1600"/></a></div><div class="photo-grid-row"><a aria-label="Enlarge: Dead seabird on a rocky shore" class="photo-tile" href="i/world-of-wounds-5.webp" style="--ratio:1.500938"><img alt="Dead seabird on a rocky shore" height="1066" loading="lazy" src="i/world-of-wounds-5.webp" width="1600"/></a><a aria-label="Enlarge: Sorting plastic fragments in the laboratory" class="photo-tile" href="i/world-of-wounds-6.webp" style="--ratio:1.500366"><img alt="Sorting plastic fragments in the laboratory" height="1365" loading="lazy" src="i/world-of-wounds-6.webp" width="2048"/></a></div></div><div class="container photo-output-wrap"><h3>Selected outputs</h3><div class="photo-outputs photo-outputs-pair"><article><a class="photo-output-thumb" href="https://www.newscientist.com/article/2441788-photos-of-an-island-paradise-reveal-plastic-threat-for-bird-population/" rel="noopener noreferrer" target="_blank"><img alt="New Scientist — Photos of an island paradise reveal plastic threat for bird population" loading="lazy" src="i/output-new-scientist.webp"/></a><h4><a href="https://www.newscientist.com/article/2441788-photos-of-an-island-paradise-reveal-plastic-threat-for-bird-population/" rel="noopener noreferrer" target="_blank">New Scientist — Photos of an island paradise reveal plastic threat for bird population ↗</a></h4></article><article><a class="photo-output-thumb" href="https://medium.com/the-new-climate/the-more-you-know-the-more-you-hurt-tales-from-the-front-line-of-environmental-research-72e5665aa8a4?sk=e0288be3e0d4822f90f5a55d53671dd3" rel="noopener noreferrer" target="_blank"><img alt="The New Climate — “The More You Know, the More You Hurt”: Environmental Researchers Share Their Wounds" loading="lazy" src="i/output-new-climate.webp"/></a><h4><a href="https://medium.com/the-new-climate/the-more-you-know-the-more-you-hurt-tales-from-the-front-line-of-environmental-research-72e5665aa8a4?sk=e0288be3e0d4822f90f5a55d53671dd3" rel="noopener noreferrer" target="_blank">The New Climate — “The More You Know, the More You Hurt”: Environmental Researchers Share Their Wounds ↗</a></h4></article></div></div></section><section class="photo-close"><div class="container"><h2>What could we explore together?</h2><p>We welcome opportunities to develop collaborative documentary and creative projects.</p><a class="btn btn-action-1" href="contact.html">Discuss an idea</a></div></section></main><footer class="pt-8 pb-12 bg-lightblue">
+<div class="container">
+<div class="row">
+<div class="mb-8 mb-md-0 col-lg-6 col-xl-6">
+<a href="index.html"><span class="signature"><img alt="Just Evidence" class="brand" src="i/reverse.png"/></span></a>
+<p class="fs-5">Independent research, photojournalism and creative practice for social and environmental justice.</p>
+<p class="fs-5">Just Evidence Ltd. <br/>All rights reserved.</p>
+<p class="fs-5">Registered company number: 17558104</p>
+<p class="fs-5">Registered company address: 4 Penchwintan Terrace, Bangor, LL57 2AQ, UK</p>
+<a href="privacy.html"><p class="fs-5 me-xxl-4">Privacy policy</p></a>
+</div>
+<div class="footer-links col-4 col-lg-2"><h5 class="mb-4">Explore</h5>
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="services.html">Services</a>
@@ -224,20 +114,13 @@
 <a href="about.html#co-production">Co-production of knowledge</a>
 <a href="services.html#documentary_photography">Documentary photography</a>
 </div>
-
-								</div>
-								<p class="fs-5 mb-0 mt-lg-0 mt-6">Copyright © 2027 Neal Haddaway</p>
-							</div>
-						</footer>
-
-		<!-- Bootstrap JS -->
-		<script src="js/bootstrap.js"></script>
-
-		<!-- AOS 3.0.0-beta.6 plugin JS (Animations) -->
-		
-		
-		<!-- Startup JS (Custom js for all blocks) - Remove ".min" if you want to edit a JS code -->
-		
-
-	</body>
+</div>
+<p class="fs-5 mb-0 mt-lg-0 mt-6">Copyright © 2027 Neal Haddaway</p>
+</div>
+</footer>
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.js"></script>
+<!-- AOS 3.0.0-beta.6 plugin JS (Animations) -->
+<!-- Startup JS (Custom js for all blocks) - Remove ".min" if you want to edit a JS code -->
+<dialog aria-label="Photograph viewer" class="photo-lightbox"><header><span aria-live="polite" class="lb-count"></span><button aria-label="Close photograph" class="lb-close" type="button">×</button></header><img alt=""/><footer><button aria-label="Previous photograph" class="lb-prev" type="button">←</button><span class="lb-caption"></span><button aria-label="Next photograph" class="lb-next" type="button">→</button></footer></dialog><script>(()=>{const d=document.querySelector('.photo-lightbox'),im=d.querySelector('img');let items=[],i=0,opener=null,oldOverflow='',start=null;function show(){const a=items[i];im.src=a.href;im.alt=a.querySelector('img').alt;d.querySelector('.lb-caption').textContent=im.alt;d.querySelector('.lb-count').textContent=`${i+1} / ${items.length}`;}function step(n){i=(i+n+items.length)%items.length;show();}document.querySelectorAll('.photo-grid').forEach(g=>{const a=[...g.querySelectorAll('a')];a.forEach((link,j)=>link.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!d.showModal)return;e.preventDefault();items=a;i=j;opener=link;show();oldOverflow=document.body.style.overflow;d.showModal();document.body.style.overflow='hidden';d.querySelector('.lb-close').focus();}));});d.querySelector('.lb-close').onclick=()=>d.close();d.querySelector('.lb-prev').onclick=()=>step(-1);d.querySelector('.lb-next').onclick=()=>step(1);d.addEventListener('close',()=>{document.body.style.overflow=oldOverflow;opener?.focus();});d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});im.addEventListener('touchstart',e=>{start=e.changedTouches[0].clientX},{passive:true});im.addEventListener('touchend',e=>{if(start!==null){const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45)step(dx<0?1:-1);start=null}},{passive:true});})();</script></body>
 </html>

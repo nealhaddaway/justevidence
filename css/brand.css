@@ -109,3 +109,17 @@ footer .signature{margin-bottom:6px}
 footer .row>div:first-child p:first-of-type{max-width:46ch}
 @media(max-width:991px){footer .footer-links{margin-top:24px}.about-copy [id]{scroll-margin-top:116px}}
 @media(max-width:480px){footer .footer-links h5{font-size:21px}footer .footer-links a{font-size:15px!important}}
+
+/* Aligned editorial icon blocks */
+body .je-service-block{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 20px;align-items:start;justify-content:initial!important;padding:24px 0!important;margin:0!important}
+body .je-service-block>.je-service-icon{width:auto!important;padding:0!important;margin:0!important;display:flex;align-items:center;justify-content:center;min-height:44px}
+body .je-service-block>.je-service-copy{width:auto!important;min-width:0;padding:0!important}
+body .je-service-block .je-icon{width:52px!important;height:47px!important;margin:0!important;display:block}
+body .je-service-copy h2{margin:0 0 14px!important;text-wrap:pretty;text-align:left;font-size:clamp(25px,2.5vw,36px)}
+body .je-service-copy p.fs-1{margin:0 0 14px!important;max-width:74ch!important;font-size:clamp(18px,1.6vw,21px)!important;line-height:1.55}
+body .je-service-copy p:last-child{margin-bottom:0!important}
+body .je-service-block+.je-service-block{border-top:1px solid #85ad9840}
+body .je-icon-heading{display:flex;align-items:center;gap:12px;margin:0 0 14px!important;min-width:0}
+body .je-icon-heading>.je-icon{flex:0 0 46px;width:46px!important;height:42px!important;margin:0!important}
+body .je-icon-heading>:is(h2,h3,h4,h5,h6){margin:0!important;text-align:left;text-wrap:pretty;min-width:0}
+@media(max-width:575px){body .je-service-block{grid-template-columns:42px minmax(0,1fr);gap:0 12px;padding:20px 0!important}body .je-service-block .je-icon{width:40px!important;height:36px!important}body .je-service-copy h2{font-size:24px}body .je-icon-heading>.je-icon{flex-basis:36px;width:36px!important;height:33px!important}}
